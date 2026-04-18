@@ -1,6 +1,6 @@
 # gifsicle-neo
 
-[![GitHub](https://img.shields.io/badge/github-llcawc/gifsicle-neo-blue)](https://github.com/llcawc/gifsicle-neo)
+![npm version](https://img.shields.io/npm/v/gifsicle-neo.svg) ![npm license](https://img.shields.io/npm/l/gifsicle-neo.svg) ![npm downloads](https://img.shields.io/npm/dm/gifsicle-neo.svg) ![Node.js version](https://img.shields.io/node/v/gifsicle-neo) ![Bundle size](https://img.shields.io/bundlephobia/min/gifsicle-neo)
 
 > **Fork notice**: This is a maintained fork of the original [`gifsicle-bin`](https://github.com/imagemin/gifsicle-bin) package. The original package is no longer actively updated. This fork includes several improvements and modernizations.
 
@@ -29,9 +29,16 @@ $ npm install gifsicle
 
 ```js
 import { execFile } from "node:child_process";
-import gifsicle from "gifsicle";
+import { gifsicle } from "gifsicle-neo";
+import { resolve } from "node:path";
+import { cwd } from "node:process";
 
-execFile(gifsicle, ["-o", "output.gif", "input.gif"], (error) => {
+const __dirname = cwd();
+const file = resolve(__dirname, "images", "input.gif");
+const out = resolve(__dirname, "images", "output.gif");
+
+execFile(gifsicle, [file, "-o", out], (error) => {
+  if (error) throw error;
   console.log("Image minified!");
 });
 ```

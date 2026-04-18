@@ -40,7 +40,8 @@
   "scripts": {
     "postinstall": "node ./dist/install.js",
     "test": "vitest --run",
-    "work": "pnpm dlx gifsicle test/world.gif -o test/world-out.gif",
+    "work": "pnpm dlx gifsicle test/input.gif -o test/output.gif",
+    "start": "node test/index.js",
     "lint": "oxlint",
     "fix": "oxlint --fix",
     "check": "oxfmt --check",

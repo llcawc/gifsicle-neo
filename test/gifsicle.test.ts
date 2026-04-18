@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import fs from 'node:fs'
 import { fileURLToPath } from 'node:url'
-import { gifsicle, binWrapper } from '../src/gifsicle.js'
+import { gifsicle, binWrapper } from '../src/index.js'
 
 /**
  * Tests for gifsicle module exports and vendor directory
