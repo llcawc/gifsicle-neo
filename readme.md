@@ -6,7 +6,7 @@
 
 > gifsicle manipulates GIF image files in many different ways. Depending on command line options, it can merge several GIFs into a GIF animation; explode an animation into its component frames; change individual frames in an animation; turn interlacing on and off; add transparency and much more.
 
-You probably want [`psimage`](https://github.com/llcawc/psimage) instead.
+You probably want [`imagemin-gifsicle`](https://github.com/imagemin/imagemin-gifsicle) or [`psimage`](https://github.com/llcawc/psimage) instead.
 
 ## Changes and features
 
@@ -22,7 +22,7 @@ You probably want [`psimage`](https://github.com/llcawc/psimage) instead.
 ## Install
 
 ```
-$ npm install gifsicle
+$ npm install gifsicle-neo
 ```
 
 ## Usage
@@ -46,7 +46,7 @@ execFile(gifsicle, [file, "-o", out], (error) => {
 ## CLI
 
 ```
-$ npm install --global gifsicle
+$ npm install --global gifsicle-neo
 ```
 
 ```
