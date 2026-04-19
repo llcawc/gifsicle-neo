@@ -1,5 +1,5 @@
 import { execFile } from 'node:child_process'
-import { gifsicle, binWrapper } from '../dist/index.js'
+import { gifsicle, bin } from '../dist/index.js'
 import { resolve } from 'node:path'
 import { cwd } from 'node:process'
 
@@ -13,4 +13,4 @@ execFile(gifsicle, [file, '-o', out], (error) => {
 })
 
 console.log('gifsicle:', gifsicle)
-console.log('binWrapper:', binWrapper)
+console.log('binWrapper:', bin)
