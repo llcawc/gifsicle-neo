@@ -1,6 +1,6 @@
 {
   "name": "gifsicle-neo",
-  "version": "8.0.1",
+  "version": "8.0.2",
   "description": "gifsicle wrapper that makes it seamlessly available as a local dependency",
   "keywords": [
     "compress",
@@ -32,6 +32,7 @@
     "package.json"
   ],
   "type": "module",
+  "types": "./dist/index.d.ts",
   "exports": {
     ".": "./dist/index.js",
     "./install": "./dist/install.js",
@@ -40,7 +41,8 @@
   "scripts": {
     "postinstall": "node ./dist/install.js",
     "test": "vitest --run",
-    "work": "pnpm dlx gifsicle test/input.gif -o test/output.gif",
+    "ver": "npx gifsicle --version",
+    "work": "npx gifsicle test/input.gif -o test/output.gif",
     "start": "node test/index.js",
     "lint": "oxlint",
     "fix": "oxlint --fix",

@@ -8,7 +8,7 @@ import { execa } from 'execa'
  * Interface for building binaries from source archives
  * Интерфейс для сборки бинарных файлов из исходных архивов
  */
-export interface BinBuild {
+interface BinBuild {
   file(source: string, commands: string[]): Promise<void>
 }
 
@@ -44,4 +44,5 @@ export async function file(source: string, commands: string[]): Promise<void> {
  * Экземпляр BinBuild по умолчанию
  */
 const binBuild: BinBuild = { file }
-export default binBuild
+export { binBuild }
+export { type BinBuild }

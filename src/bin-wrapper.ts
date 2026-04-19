@@ -60,9 +60,12 @@ class BinWrapper {
    */
   private findSrc(): string | undefined {
     const { platform, arch } = process
+    // Нормализуем архитектуру для совместимости с историческими обозначениями
+    // Node.js использует 'ia32' для 32-битных x86, а в бинарниках используется 'x86'
+    const normalizedArch = arch === 'ia32' ? 'x86' : arch
     for (const entry of this.entries) {
       const osMatch = entry.os === undefined || entry.os === platform
-      const archMatch = entry.arch === undefined || entry.arch === arch
+      const archMatch = entry.arch === undefined || entry.arch === normalizedArch
       if (osMatch && archMatch) {
         return entry.url
       }

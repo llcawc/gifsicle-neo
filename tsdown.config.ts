@@ -1,16 +1,17 @@
 import { defineConfig } from 'tsdown'
 
 export default defineConfig({
-  entry: ['./src/index.ts', './src/install.ts'],
-
+  entry: ['./src/*.ts'],
   format: {
     esm: {
       fixedExtension: false,
-      target: ['esnext'],
+      target: ['node20'],
     },
   },
   dts: {
     tsgo: true,
   },
-  exports: false,
+  exports: {
+    exclude: [/^bin*/],
+  },
 })

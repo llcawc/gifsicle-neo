@@ -5,8 +5,8 @@ import { fileURLToPath } from 'node:url'
 
 import { execa } from 'execa'
 
-import binBuild from './bin-build.js'
-import { binWrapper as bin } from './gifsicle.js'
+import { binBuild } from './bin-build.js'
+import { bin } from './index.js'
 
 /**
  * Check if a command is available in the system PATH.

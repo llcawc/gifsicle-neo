@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import fs from 'node:fs'
 import { fileURLToPath } from 'node:url'
-import { gifsicle, binWrapper } from '../src/index.js'
+import { gifsicle, bin } from '../src/index.js'
 
 /**
  * Tests for gifsicle module exports and vendor directory
@@ -15,9 +15,9 @@ describe('gifsicle', () => {
   })
 
   it('should export binWrapper instance', () => {
-    expect(binWrapper).toBeDefined()
-    expect(typeof binWrapper.path).toBe('function')
-    expect(binWrapper.path()).toBe(gifsicle)
+    expect(bin).toBeDefined()
+    expect(typeof bin.path).toBe('function')
+    expect(bin.path()).toBe(gifsicle)
   })
 
   it('should have a valid vendor directory', () => {
@@ -32,10 +32,10 @@ describe('gifsicle', () => {
  */
 describe('binWrapper', () => {
   it('should have method run', () => {
-    expect(typeof binWrapper.run).toBe('function')
+    expect(typeof bin.run).toBe('function')
   })
 
   it('should have method version', () => {
-    expect(typeof binWrapper.version).toBe('function')
+    expect(typeof bin.version).toBe('function')
   })
 })

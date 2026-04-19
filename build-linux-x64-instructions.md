@@ -1,6 +1,6 @@
 # how to build gifsicle for x64 Linux
 
-Start an **amazon linux 64 bit x86 ec2 AMI**  (x86 64 bit is super important, that ensures we're on the same platform that lambda runs on.)
+Start an **amazon linux 64 bit x86 ec2 AMI** (x86 64 bit is super important, that ensures we're on the same platform that lambda runs on.)
 
 login to the ec2 instance and run this:
 
