@@ -1,6 +1,9 @@
 # gifsicle-neo
 
-![npm version](https://img.shields.io/npm/v/gifsicle-neo.svg) ![npm license](https://img.shields.io/npm/l/gifsicle-neo.svg) ![npm downloads](https://img.shields.io/npm/dm/gifsicle-neo.svg) ![Node.js version](https://img.shields.io/node/v/gifsicle-neo) ![Bundle size](https://img.shields.io/bundlephobia/min/gifsicle-neo)
+[![npm version](https://img.shields.io/npm/v/gifsicle-neo.svg?style=flat&logo=npm)](https://www.npmjs.com/package/gifsicle-neo)
+![npm license](https://img.shields.io/npm/l/gifsicle-neo.svg)
+[![Node.js Support](https://img.shields.io/node/v/gifsicle-neo.svg?style=flat&logo=node.js)](package.json)
+[![Downloads](https://img.shields.io/npm/dm/gifsicle-neo.svg?style=flat&logo=npm)](https://www.npmjs.com/package/gifsicle-neo)
 
 > **Fork notice**: This is a maintained fork of the original [`gifsicle-bin`](https://github.com/imagemin/gifsicle-bin) package. The original package is no longer actively updated. This fork includes several improvements and modernizations.
 
